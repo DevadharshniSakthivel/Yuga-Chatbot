@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YUGA - Sustainable Energy AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for UI Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="header-title">
+                <i class="fa-solid fa-bolt-lightning text-yellow"></i>
+                <h2>YUGA Energy Assistant</h2>
+            </div>
+            <div class="role-selector">
+                <label for="userRole">Role:</label>
+                <select id="userRole">
+                    <option value="producer">Prosumer (Producer)</option>
+                    <option value="buyer">Energy Buyer</option>
+                    <option value="admin">System Admin</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Chat Area -->
+        <div class="chat-box" id="chatBox">
+            <div class="message bot-message">
+                Hello! I am YUGA AI. How can I assist you with renewable energy monitoring, marketplace listings, or battery telemetry today?
+            </div>
+        </div>
+
+        <!-- System Quick Actions -->
+        <div class="quick-actions">
+            <button onclick="triggerQuickAction('How is my surplus energy calculated, and how much do I have?')">⚡ Surplus Energy</button>
+            <button onclick="triggerQuickAction('How does battery health and SOC monitoring work?')">🔋 Battery Telemetry</button>
+            <button onclick="triggerQuickAction('What generation forecasting can the AI give me?')">📊 Generation Forecast</button>
+            <button onclick="triggerQuickAction('How do I list surplus energy for sale, and can distant buyers see it?')">🛒 Sell Energy</button>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Ask YUGA AI about energy, battery, or marketplace..." />
+            <button id="sendBtn"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

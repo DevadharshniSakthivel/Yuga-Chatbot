@@ -1,0 +1,18 @@
+{
+  "name": "yuga-assistant",
+  "version": "1.0.0",
+  "description": "YUGA Assistant - chatbot backend for the YUGA renewable energy & battery marketplace",
+  "main": "server/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.4.1",
+    "nanoid": "^3.3.7"
+  }
+}

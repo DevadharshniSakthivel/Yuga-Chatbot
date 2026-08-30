@@ -1,0 +1,180 @@
+{
+  "sessions": {
+    "sess_s7kwcyl2vejmtejg3tq": {
+      "id": "sess_s7kwcyl2vejmtejg3tq",
+      "role": "producer",
+      "created_at": "2026-08-29T15:31:31.311Z"
+    },
+    "sess_1gmmp0jn1mfmtejigaf": {
+      "id": "sess_1gmmp0jn1mfmtejigaf",
+      "role": "producer",
+      "created_at": "2026-08-29T15:33:20.002Z"
+    },
+    "sess_e65xufy9kkmtejo7uu": {
+      "id": "sess_e65xufy9kkmtejo7uu",
+      "role": "producer",
+      "created_at": "2026-08-29T15:37:49.911Z"
+    },
+    "sess_4jysna9sby3mtfo83gp": {
+      "id": "sess_4jysna9sby3mtfo83gp",
+      "role": "producer",
+      "created_at": "2026-08-30T10:34:54.864Z"
+    }
+  },
+  "messages": [
+    {
+      "id": 1,
+      "session_id": "sess_s7kwcyl2vejmtejg3tq",
+      "sender": "user",
+      "content": "Hi",
+      "created_at": "2026-08-29T15:31:31.312Z"
+    },
+    {
+      "id": 2,
+      "session_id": "sess_1gmmp0jn1mfmtejigaf",
+      "sender": "user",
+      "content": "hi",
+      "created_at": "2026-08-29T15:33:20.002Z"
+    },
+    {
+      "id": 3,
+      "session_id": "sess_e65xufy9kkmtejo7uu",
+      "sender": "user",
+      "content": "hi",
+      "created_at": "2026-08-29T15:37:49.911Z"
+    },
+    {
+      "id": 4,
+      "session_id": "sess_e65xufy9kkmtejo7uu",
+      "sender": "assistant",
+      "content": "Hello! I'm the YUGA Assistant. I'm here to help you understand how our renewable energy and battery trading marketplace works.\n\nWhether you're looking to list your surplus energy, buy from a local producer, or integrate your IoT sensors and battery systems, I can guide you through the process. \n\nHow can I help you today?",
+      "created_at": "2026-08-29T15:37:55.311Z"
+    },
+    {
+      "id": 5,
+      "session_id": "sess_e65xufy9kkmtejo7uu",
+      "sender": "user",
+      "content": "How is my surplus energy calculated, and how much do I have?",
+      "created_at": "2026-08-29T15:37:59.333Z"
+    },
+    {
+      "id": 6,
+      "session_id": "sess_e65xufy9kkmtejo7uu",
+      "sender": "assistant",
+      "content": "Your surplus energy is calculated based on real-time data from your IoT sensors. It is simply your **total energy generated minus your total energy consumed**.\n\nFor example, if your sensors report that you generated 50 kWh and consumed 30 kWh, you have 20 kWh of available surplus.\n\nRegarding your current balance: As an AI assistant, I don't have access to your live account or sensor data. You can view your exact surplus amounts and current generation stats by checking your YUGA dashboard. \n\nOnce your surplus is identified, you decide what to do with it—you can either store it in your battery system or list it on the marketplace for others to buy.",
+      "created_at": "2026-08-29T15:38:01.832Z"
+    },
+    {
+      "id": 7,
+      "session_id": "sess_e65xufy9kkmtejo7uu",
+      "sender": "user",
+      "content": "is peer to peer connection is possible",
+      "created_at": "2026-08-29T15:38:18.583Z"
+    },
+    {
+      "id": 8,
+      "session_id": "sess_e65xufy9kkmtejo7uu",
+      "sender": "assistant",
+      "content": "Yes, peer-to-peer trading is exactly how YUGA works!\n\nWe connect producers and buyers directly through our marketplace rather than having a utility company act as the seller. Here is how it functions:\n\n*   **For Producers:** You create a listing from your surplus energy, set your quantity and price, and once verified, it appears on the marketplace.\n*   **For Buyers:** You can browse these listings, view the specific generation and source details, and purchase energy directly from a producer.\n*   **Our Role:** YUGA manages the platform's backend—handling the listings, matching buyers to sellers, verifying the energy data via your IoT sensors, and recording the transaction for transparency.\n\nEssentially, we provide the infrastructure and secure environment to match your specific supply with another user's demand.",
+      "created_at": "2026-08-29T15:38:21.597Z"
+    },
+    {
+      "id": 9,
+      "session_id": "sess_e65xufy9kkmtejo7uu",
+      "sender": "user",
+      "content": "How does battery health and SOC monitoring work?",
+      "created_at": "2026-08-29T15:39:10.088Z"
+    },
+    {
+      "id": 10,
+      "session_id": "sess_e65xufy9kkmtejo7uu",
+      "sender": "assistant",
+      "content": "We monitor battery health by connecting to your Battery Management System (BMS) through an IoT interface. This allows YUGA to pull essential telemetry in real-time, including:\n\n*   **State of Charge (SOC):** How much energy is currently stored in your battery.\n*   **State of Health (SOH):** An indicator of your battery’s overall condition and longevity.\n*   **Performance Metrics:** Voltage, current, temperature, and current cycle counts.\n\nWhen you list a battery for sale or rent, this data is displayed to potential buyers so they can accurately assess its condition and performance history (e.g., \"Battery Health: 92%, Capacity: 10 kWh, SOC: 78%, Cycles: 450\").\n\nPlease note that while we currently use this telemetry for monitoring and listing individual energy assets, a dedicated, broader **Battery Marketplace** (designed for buying/selling battery units based on lifecycle and compatibility) is currently a **Future Enhancement** and is not yet fully built out.",
+      "created_at": "2026-08-29T15:39:16.688Z"
+    },
+    {
+      "id": 11,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "user",
+      "content": "How does battery health and SOC monitoring work?",
+      "created_at": "2026-08-30T10:34:54.866Z"
+    },
+    {
+      "id": 12,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "assistant",
+      "content": "YUGA monitors battery health by connecting directly to your hardware via a BMS (Battery Management System) and IoT interface.\n\nOur system pulls real-time telemetry, including:\n*   **State of Charge (SOC):** How much energy is currently stored.\n*   **State of Health (SOH):** The overall health percentage of the battery.\n*   **Vital Stats:** Current, voltage, temperature, and total cycle count.\n\nThis data is surfaced directly on the platform so buyers can see exactly what they are getting before they trade. \n\n*Note: While you can currently monitor and trade energy, our dedicated Battery Marketplace—which focuses on the broader exchange of physical battery units based on capacity and compatibility—is part of our roadmap for future enhancements.*",
+      "created_at": "2026-08-30T10:35:01.356Z"
+    },
+    {
+      "id": 13,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "user",
+      "content": "peer to peer transaction is possible?",
+      "created_at": "2026-08-30T10:35:27.755Z"
+    },
+    {
+      "id": 14,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "assistant",
+      "content": "Yes, peer-to-peer trading is exactly how YUGA works! We directly connect your surplus energy to buyers without needing a traditional utility company to act as the middleman.\n\nHere is how the process works:\n*   **For Producers:** You select your surplus energy, set your desired quantity and price, and create a listing. Once verified, it shows up on the marketplace.\n*   **For Buyers:** You can browse and filter available listings, view the source and location of the energy, and make a purchase directly.\n*   **Behind the Scenes:** YUGA handles the matching, verification, and recording of the transaction to ensure everything is transparent and tracked in your transaction history.\n\nWhile I can guide you through this process, I cannot execute the purchase or create a listing for you directly through this chat—you’ll need to handle those actions in the marketplace interface.",
+      "created_at": "2026-08-30T10:35:29.969Z"
+    },
+    {
+      "id": 15,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "user",
+      "content": "How do I list surplus energy for sale, and can distant buyers see it?",
+      "created_at": "2026-08-30T10:57:04.217Z"
+    },
+    {
+      "id": 16,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "assistant",
+      "content": "To list your surplus energy, simply check your real-time IoT dashboard where YUGA calculates your available energy (Total Generated minus Total Consumed). Once your surplus is identified, you can choose to list that specific amount for sale directly on the Energy Marketplace.\n\nRegarding distant buyers:\n\n*   **Visibility:** Yes, you can browse, search, and filter listings from all over the platform; everyone can see your listing regardless of their location.\n*   **Transaction Limits:** While buyers can see your listing from far away, a physical energy transaction requires you and the buyer to be on the same grid or a compatible local distribution network. \n*   **Matching:** Our AI-powered matching system helps prioritize connections between buyers and producers who are physically compatible to ensure the electricity can actually be delivered.\n\nIn short, you can list and show your energy to anyone, but the trade is currently restricted to those within your compatible grid network. Cross-region trading is a planned roadmap enhancement, so stay tuned for updates on our smart-grid integration!",
+      "created_at": "2026-08-30T10:57:07.833Z"
+    },
+    {
+      "id": 17,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "user",
+      "content": "How do I list surplus energy for sale, and can distant buyers see it?",
+      "created_at": "2026-08-30T10:57:19.142Z"
+    },
+    {
+      "id": 18,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "assistant",
+      "content": "To list your surplus energy, you can monitor your dashboard to see your available energy (Total Generated minus Total Consumed). From there, you have the option to manually list that surplus on the Energy Marketplace—the platform does not list it automatically.\n\nRegarding distant buyers:\n\n*   **Visibility:** Yes, buyers across the entire platform can see your listing. Our search and filter tools are designed to work globally, so anyone can browse and compare available energy.\n*   **Grid Compatibility:** Because electricity is a physical resource, a transaction can only be completed if you and the buyer are connected to the same electrical grid or a compatible local distribution network. \n*   **AI Matching:** Our AI system helps ensure you are matched with buyers who are physically able to receive your energy based on your location.\n\nWhile you can \"shop\" for energy from anywhere, actual trading is currently limited by your grid connection. Expanding to wider-distance trading through smart-grid integration is on our roadmap for future updates!",
+      "created_at": "2026-08-30T10:57:22.440Z"
+    },
+    {
+      "id": 19,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "user",
+      "content": "What generation forecasting can the AI give me?",
+      "created_at": "2026-08-30T10:59:08.899Z"
+    },
+    {
+      "id": 20,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "assistant",
+      "content": "Our AI engine analyzes your IoT data and historical market trends to provide you with actionable insights. For energy generation, it specifically provides:\n\n*   **Generation Forecasting:** The system predicts how much energy your setup is likely to produce based on your historical generation patterns.\n*   **Demand Forecasting:** It also predicts your own future consumption needs, which helps you calculate exactly how much surplus you’ll have available to sell.\n*   **Best-Time-to-Trade Suggestions:** The AI recommends the optimal times for you to buy or sell energy based on current market availability, price trends, and demand fluctuations.\n\n**A quick reminder:** The AI provides these insights as recommendations to help you make informed decisions, but it never executes a trade on your behalf. You are always the one in control of the final decision to buy or sell.",
+      "created_at": "2026-08-30T10:59:15.570Z"
+    },
+    {
+      "id": 21,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "user",
+      "content": "who is consumer",
+      "created_at": "2026-08-30T10:59:38.001Z"
+    },
+    {
+      "id": 22,
+      "session_id": "sess_4jysna9sby3mtfo83gp",
+      "sender": "assistant",
+      "content": "In the context of the YUGA marketplace, a **consumer** is any user who is looking to purchase surplus renewable energy. \n\nConsumers use the platform to:\n*   **Browse and Search:** Look through energy listings from various producers across the platform.\n*   **Filter Options:** Find the right energy based on criteria like price, source, and availability.\n*   **Review Data:** Check specific energy details, such as the producer's location, quantity available, and generation information, to ensure it meets their needs.\n*   **Initiate Transactions:** Once a suitable listing is found, the consumer initiates the purchase, which is then processed, recorded, and tracked within the platform's transaction history.\n\nWhile any user can browse listings on the marketplace, a consumer can only successfully complete a purchase if they are connected to the same electrical grid or a compatible local distribution network as the producer, ensuring the physical energy can be delivered.",
+      "created_at": "2026-08-30T10:59:40.759Z"
+    }
+  ]
+}
