@@ -19,6 +19,11 @@
       "id": "sess_4jysna9sby3mtfo83gp",
       "role": "producer",
       "created_at": "2026-08-30T10:34:54.864Z"
+    },
+    "sess_igrs1ki9vyjmthf38jm": {
+      "id": "sess_igrs1ki9vyjmthf38jm",
+      "role": "producer",
+      "created_at": "2026-08-31T15:52:51.634Z"
     }
   },
   "messages": [
@@ -175,6 +180,20 @@
       "sender": "assistant",
       "content": "In the context of the YUGA marketplace, a **consumer** is any user who is looking to purchase surplus renewable energy. \n\nConsumers use the platform to:\n*   **Browse and Search:** Look through energy listings from various producers across the platform.\n*   **Filter Options:** Find the right energy based on criteria like price, source, and availability.\n*   **Review Data:** Check specific energy details, such as the producer's location, quantity available, and generation information, to ensure it meets their needs.\n*   **Initiate Transactions:** Once a suitable listing is found, the consumer initiates the purchase, which is then processed, recorded, and tracked within the platform's transaction history.\n\nWhile any user can browse listings on the marketplace, a consumer can only successfully complete a purchase if they are connected to the same electrical grid or a compatible local distribution network as the producer, ensuring the physical energy can be delivered.",
       "created_at": "2026-08-30T10:59:40.759Z"
+    },
+    {
+      "id": 23,
+      "session_id": "sess_igrs1ki9vyjmthf38jm",
+      "sender": "user",
+      "content": "Hi",
+      "created_at": "2026-08-31T15:52:51.634Z"
+    },
+    {
+      "id": 24,
+      "session_id": "sess_igrs1ki9vyjmthf38jm",
+      "sender": "assistant",
+      "content": "Hello! I'm the YUGA Assistant. I’m here to help you understand how our renewable energy and battery marketplace works.\n\nWhether you're looking to sell your surplus energy, buy from a local producer, or integrate your IoT devices and batteries, I can walk you through the process.\n\nHow can I help you today?",
+      "created_at": "2026-08-31T15:52:54.960Z"
     }
   ]
 }
